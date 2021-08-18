@@ -13,15 +13,18 @@
 * ### 放大器上下电顺序：
   * 上电：总变压器 → 放大器电源 → 确认连接正常 → NetStation
   * 下电：**首先关闭放大器** → 确认关闭 → 放大器电源 → 总变压器
-  关闭放大器总共3种方法：
-     * （1） nestation acquistion界面里右边panel里点击shutdown amplifier，退出netstation
-     * （2）  结束记录后，会出现3个选项，此时可以选择‘shut down amplifier’关闭放大器
-     * （3）  退出netstation后打开firefox,输入10.10.10.51，出现放大器界面后，右上角设置里选择shutdown amplifier，直至被告知放大器已熄灭
+  关闭放大器总共3种方法：  
+     （1） nestation acquistion界面里右边panel里点击shutdown amplifier，退出netstation  
+     （2）  结束记录后，会出现3个选项，此时可以选择‘shut down amplifier’关闭放大器  
+     （3）  退出netstation后打开firefox,输入10.10.10.51，出现放大器界面后，右上角设置里选择shutdown amplifier，直至被告知放大器已熄灭  
 * ### Netstation设置：
   * 设置workspace ，如ECI（experiment control interface）
   * 设置正确的放大器，如NA400
-  * 设置需要的采样率，如1000s/s
+  * 设置需要的采样率，如1000s/s  
   * 这3个选项在on 按钮点开后变成灰色而不可更改。其他任何选项在数据采集时可随意更改而不影响数据，如滤波器设置。
 
+> ## 3. 软件准备
 ***
-参考：[常规采集操作流程及注意事项](https://mp.weixin.qq.com/s/f4U0-h0ohmZZxZe4zd9mxg)
+参考：  
+[常规采集操作流程及注意事项](https://mp.weixin.qq.com/s/f4U0-h0ohmZZxZe4zd9mxg)  
+[数据质量保证之正确的佩戴电极帽（图文教程）](https://mp.weixin.qq.com/s/vtY2z5gNhkg46eSQ_4MK8Q)
