@@ -11,23 +11,12 @@
 
 > ## 2. 软件准备
 * ### 放大器上下电顺序：
-  * 上电：
-    * 1 开总变压器，电源按钮显示灯亮
-    * 2 开放大器电源，可观察放大器后面板，电源灯会立刻点亮，光纤数据灯在大约5秒后会闪烁
-    * 3 开刺激主机，采集电脑主机，各个显示器（无先后顺序），输入默认密码
-    * 4 进入苹果桌面后，打开firefox，输入10.10.10.51(放大器IP)，确认出现放大器界面
-    * 5 观察blackbox，8口默认放大器，1-7口可任意连接电脑，此时应该有3个灯闪烁，8号放大器，2个插入了网线的口分别代表采集和刺激电脑
-    * 6 退出firefox，打开netstaion/acquisition
-  * 下电：
-    * 1 **首先关闭放大器**：在nestation acquistion左上角点击off（断开netstation和放大器的连接）后，再实际关闭放大器，总共3种方法：
-        * （1） nestation acquistion界面里右边panel里点击shutdown amplifier，退出netstation
-        * （2）  结束记录后，会出现3个选项，此时可以选择‘shut down amplifier’关闭放大器
-        * （3）  退出netstation后打开firefox,输入10.10.10.51，出现放大器界面后，右上角设置里选择shutdown amplifier，直至被告知放大器已熄灭
-    * 2 开放大器电源，可观察放大器后面板，电源灯会立刻点亮，光纤数据灯在大约5秒后会闪烁
-    * 3 开刺激主机，采集电脑主机，各个显示器（无先后顺序），输入默认密码
-    * 4 进入苹果桌面后，打开firefox，输入10.10.10.51(放大器IP)，确认出现放大器界面
-    * 5 观察blackbox，8口默认放大器，1-7口可任意连接电脑，此时应该有3个灯闪烁，8号放大器，2个插入了网线的口分别代表采集和刺激电脑
-    * 6 退出firefox，打开netstaion/acquisition
+  * 上电：总变压器 → 放大器电源 → 确认连接正常 → NetStation
+  * 下电：**首先关闭放大器** → 确认关闭 → 放大器电源 → 总变压器
+  关闭放大器总共3种方法：
+     * （1） nestation acquistion界面里右边panel里点击shutdown amplifier，退出netstation
+     * （2）  结束记录后，会出现3个选项，此时可以选择‘shut down amplifier’关闭放大器
+     * （3）  退出netstation后打开firefox,输入10.10.10.51，出现放大器界面后，右上角设置里选择shutdown amplifier，直至被告知放大器已熄灭
 
 
 ***
